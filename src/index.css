@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --fb-bg: #F5F0E6;
+    --fb-sidebar: #EFE9DC;
+    --fb-card: #FFFFFF;
+    --fb-gold: #D4AF37;
+    --fb-gold-ink: #8B6B15;
+    --fb-charcoal: #171717;
+    --fb-ivory: #F5F0E6;
+  }
+
+  .dark {
+    --fb-bg: #171717;
+    --fb-sidebar: #202020;
+    --fb-card: #202020;
+    --fb-gold: #D4AF37;
+    --fb-gold-ink: #D4AF37;
+    --fb-charcoal: #F5F0E6;
+    --fb-ivory: #F5F0E6;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  header, aside, nav, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #171717 !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

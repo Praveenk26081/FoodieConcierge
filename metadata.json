@@ -1,0 +1,6 @@
+{
+  "name": "FoodieBot",
+  "description": "FoodieBot – AI-Powered Multi-Vendor Food Ordering, Home Kitchen & Healthy Food Marketplace.",
+  "requestFramePermissions": ["geolocation", "microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
